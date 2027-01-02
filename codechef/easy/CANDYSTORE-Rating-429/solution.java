@@ -6,10 +6,20 @@ public class Main {
         int t = scanner.nextInt();
 
         while (t-- > 0) {
-            int x = scanner.nextInt();
-            int y = scanner.nextInt();
-            System.out.println(y + Math.max(0, y - x));
-            // Your code goes here
+            int X = scanner.nextInt();
+            int Y = scanner.nextInt();
+            
+            int totalAmount = 0;
+                
+            if (Y <= X) {
+                totalAmount = Y;
+            } else {
+                int extraChocolates = Y - X;
+                totalAmount = X + (extraChocolates * 2);
+            }
+                
+            System.out.println(totalAmount);
+        
         }
     }
 }
