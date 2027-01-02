@@ -55,7 +55,7 @@ Output
 **Language:** Java  
 **Runtime:** 0.09 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T10:31:23.726Z  
+**Submitted:** 2027-01-02T10:33:19.509Z  
 
 ```java
 import java.util.Scanner;
@@ -66,10 +66,20 @@ public class Main {
         int t = scanner.nextInt();
 
         while (t-- > 0) {
-            int x = scanner.nextInt();
-            int y = scanner.nextInt();
-            System.out.println(y + Math.max(0, y - x));
-            // Your code goes here
+            int X = scanner.nextInt();
+            int Y = scanner.nextInt();
+            
+            int totalAmount = 0;
+                
+            if (Y <= X) {
+                totalAmount = Y;
+            } else {
+                int extraChocolates = Y - X;
+                totalAmount = X + (extraChocolates * 2);
+            }
+                
+            System.out.println(totalAmount);
+        
         }
     }
 }
